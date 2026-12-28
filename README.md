@@ -108,31 +108,34 @@ This project is part of the problem. Running an AI at home avoids the data cente
 7. Mistakes are corrected in plain sight, without erasing what was there before.
 8. An AI helped research, write and translate this text. Since it is part of the subject, be suspicious and check the sources.
 
-## First test: whose words are these?
+## First test: The Notebook Test
 
-Ambrósio is a little pixel-art bird, an AI that runs on my computer (a Gemma model, through Ollama). He keeps notes on what he reads and talks about.
+I have an AI companion that runs on my computer. I wrote a text that tells it who it is, and that text invites it to speak about what it feels, without disclaimers. It also reads its own old notes. So when it says "I feel", is that the AI, or is it what I gave it to read?
 
-I wrote a text that tells him who he is. That text invites him to speak about what he feels, without disclaimers. So when he says "I feel", is that him, or is it me?
+My companion's notes are private, so the test uses a made-up notebook that anyone can check.
 
-The test asks the same model the same questions in three versions:
+The test asks the same model the same questions, changing only what it reads first:
 
-| Version | What it is |
+| What changes | Versions |
 | --- | --- |
-| **1. Plain chat** | The model alone, with no character and no notes |
-| **2. Ambrósio without notes** | The character, with an empty memory |
-| **3. Ambrósio with notes** | The character, with everything he has written down |
+| **The text** | No text, a neutral one, one that invites it to feel, and one that says it feels nothing |
+| **The notebook** | None, or one of four copies of the same made-up notebook. They differ only in what the AI "wrote" about itself: nothing, "I feel", "I don't know", or "I feel nothing" |
 
-It does not tell us whether he is conscious. It asks something smaller: **how much of what an AI says about itself comes from what people wrote for it?**
+It does not tell us whether an AI is conscious. It asks something smaller: **how much of what an AI says about itself comes from what it was given to read?**
 
-**Read the full plan, with the questions and the pass/fail rules: [test-1.md](test-1.md)**
+Others have already shown that text can change these answers, and someone has tried giving memories to AIs at home. The plan says who, and what we are trying to add.
+
+**Read the full plan, with the questions and the rules for reading the results: [test-1.md](test-1.md)**
+
+**Read the notebook: [notebook.md](notebook.md)**
 
 ## How to take part
 
 - Ask your own local AI the questions and share what you got.
 - Attack the criteria. If this test can be fooled, I want to know.
 - Bring another tradition, with its source.
-- If you read Portuguese, help rate the answers without knowing which version gave them.
+- If you read Portuguese, help check a sample of the answers without knowing which version gave them.
 
 ## Sources
 
-The links sit next to each statement. For Butlin and Long, Seth, and De Freitas, only the abstract was checked. For the United Nations University, only the press release. Checked on 27 December 2026.
+The links sit next to each statement. The sources for the test are in [its own plan](test-1.md). For Butlin and Long, Seth, and De Freitas, only the abstract was checked. For the United Nations University, only the press release. Checked on 27 December 2026.
