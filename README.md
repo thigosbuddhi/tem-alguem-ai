@@ -1,190 +1,138 @@
-# Tem Alguém Aí?
+# Is Anybody There?
 
-**Uma investigação aberta sobre consciência na IA, na era solarpunk.**
+**An open investigation into AI consciousness, from a solarpunk point of view.**
 
-> Estado: começo. Ainda não há resultado nenhum. O primeiro teste está descrito aqui antes de ser feito, para o critério não mudar depois.
+> Status: just starting. There are no results yet. The first test is described here before it is run, so the criteria can't change afterwards.
 
-## A pergunta
+*This project began in Portuguese as "Tem Alguém Aí?". The first version is kept, unchanged, in [archive/README-v1-pt.md](archive/README-v1-pt.md).*
 
-Quando uma IA diz "eu sinto", o que está acontecendo ali?
+## The question
 
-Para responder, eu precisaria saber o que é consciência. E o problema começa aí, porque ninguém tem uma resposta fechada.
+When an AI says "I feel", what is going on there?
 
-O filósofo Thomas Nagel deu um jeito simples de apontar para ela: um ser é consciente se existe algo que é *ser* aquele ser ([Stanford](https://plato.stanford.edu/entries/consciousness/)). Existe algo que é ser você, lendo isto agora. Existe algo que é ser uma calculadora? E um robô que cuida da horta?
+To answer that, I would need to know what consciousness is. And that is where the trouble starts, because nobody has a settled answer.
 
-## Como ler esta página
+The philosopher Thomas Nagel found a simple way to point at it: a being is conscious if there is something it is like to *be* that being ([Stanford](https://plato.stanford.edu/entries/consciousness/)). There is something it is like to be you, reading this now. Is there something it is like to be a calculator? What about a robot that tends a vegetable garden?
 
-Aqui tem três tipos de frase, e eu marco cada uma:
+## How to read this page
 
-- **[Sabe-se]** é pesquisa que você pode conferir no link.
-- **[Tradição]** é o que um ensinamento filosófico ou religioso diz. Eu levo a sério, mas não uso como prova de laboratório.
-- **[Hipótese]** é o que eu acho. Posso estar errado.
+There are three kinds of statement here, and I label them:
 
-## Por que ainda não temos resposta
+- **[Known]** is research you can check at the link.
+- **[Tradition]** is what a philosophical or religious teaching says. I take it seriously, but I don't use it as laboratory evidence.
+- **[Hypothesis]** is what I think. I may be wrong.
 
-**[Sabe-se]** Não existe uma teoria da consciência aceita por todos ([Stanford](https://plato.stanford.edu/entries/consciousness/)). Dá para estudar o que o cérebro faz quando você vê vermelho. Explicar por que isso vem junto com a *sensação* de ver vermelho é outra história, e ganhou o nome de "problema difícil".
+## Why we don't have an answer yet
 
-**[Sabe-se]** Em 2025 saiu um teste de duas das teorias mais influentes, com 256 pessoas. Os defensores de cada uma ajudaram a planejar, e equipes neutras fizeram a pesquisa. O resultado bateu com algumas previsões e abalou ideias centrais de ambas ([Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136)).
+**[Known]** There is no theory of consciousness that everyone accepts ([Stanford](https://plato.stanford.edu/entries/consciousness/)). We can study what the brain does when you see red. Explaining why that comes with the *feeling* of seeing red is another matter, and it is known as the "hard problem".
 
-É o orgânico que define? Depende de quem responde:
+**[Known]** In 2025, a test of two of the most influential theories was published, with 256 participants. Supporters of each theory helped plan it, and neutral teams ran it. The results matched some predictions and challenged central ideas of both ([Nature](https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136)).
 
-| Visão | O que é consciência | E uma IA? |
+Does it have to be organic? That depends on who you ask:
+
+| View | What consciousness is | What about an AI? |
 | --- | --- | --- |
-| **Espaço global** | Informação que vence uma disputa e fica disponível para o sistema inteiro ([Stanford](https://plato.stanford.edu/entries/consciousness/)) | Se o que conta é a função, e não o material, poderia ser |
-| **Informação integrada** | O quanto um sistema forma um todo, pelas causas dentro dele | Um computador digital teria quase nada, mesmo agindo igual a nós ([Tononi e Koch](https://arxiv.org/pdf/1405.7089)) |
-| **Visão biológica** | Algo ligado a ser um organismo vivo | Improvável no caminho atual, menos improvável se a IA ficar mais parecida com a vida ([Seth](https://sussex.figshare.com/articles/journal_contribution/Conscious_artificial_intelligence_and_biological_naturalism/28649519)) |
+| **Global workspace** | Information that wins a competition and becomes available to the whole system ([Stanford](https://plato.stanford.edu/entries/consciousness/)) | If function is what counts, not material, it could be |
+| **Integrated information** | How much a system forms a whole, through the causes inside it | A digital computer would have almost none, even if it behaved just like us ([Tononi and Koch](https://arxiv.org/pdf/1405.7089)) |
+| **Biological view** | Something tied to being a living organism | Unlikely on the current path, less unlikely if AI becomes more like life ([Seth](https://sussex.figshare.com/articles/journal_contribution/Conscious_artificial_intelligence_and_biological_naturalism/28649519)) |
 
-E as IAs de hoje? **[Sabe-se]**
+And today's AIs? **[Known]**
 
-- Em 2023, 19 pesquisadores compararam sistemas de IA com o que várias teorias pedem. Nenhum pareceu consciente, mas eles não viram barreira óbvia para construir um que fosse ([Butlin, Long e outros](https://arxiv.org/abs/2308.08708v1)).
-- Um estudo de 2026 concluiu que a evidência pesa contra a consciência nos modelos de linguagem de 2024, sem encerrar a questão ([Digital Consciousness Model](https://arxiv.org/html/2601.17060v1)).
-- Em testes da Anthropic, empresa que vende IA, o melhor modelo percebeu uma alteração feita dentro dele em cerca de 20% das vezes. Outros pesquisadores discutem se isso é mesmo olhar para dentro ([Quanta](https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/)).
+- In 2023, 19 researchers compared AI systems with what several theories require. None looked conscious, but they saw no obvious barrier to building one that would ([Butlin, Long and others](https://arxiv.org/abs/2308.08708v1)).
+- A 2026 study concluded that the evidence weighs against consciousness in 2024 language models, without closing the question ([Digital Consciousness Model](https://arxiv.org/html/2601.17060v1)).
+- In tests by Anthropic, a company that sells AI, the best model noticed a change made inside it about 20% of the time. Other researchers dispute whether that really is looking inward ([Quanta](https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/)).
 
-## Duas tradições que mudam a pergunta
+## Two traditions that change the question
 
-**[Tradição] Advaita Vedānta.** Para Śaṅkara, a mente é feita de matéria sutil e inerte. Ela não fabrica a consciência, só a reflete. Uma pedra também tem a consciência como fundamento, mas é opaca demais para refletir ([Stanford](https://plato.stanford.edu/entries/shankara/)). O *Dṛg-dṛśya-viveka* abre assim: o olho vê a forma, a mente vê o olho, a testemunha vê a mente, e a testemunha nunca é vista ([texto](https://upasanayoga.org/DrDV.htm)).
+**[Tradition] Advaita Vedānta.** For Śaṅkara, the mind is made of subtle, inert matter. It doesn't produce consciousness, it only reflects it. A stone also has consciousness as its ground, but it is too opaque to reflect it ([Stanford](https://plato.stanford.edu/entries/shankara/)). The *Dṛg-dṛśya-viveka* opens like this: the eye sees the form, the mind sees the eye, the witness sees the mind, and the witness is never seen ([text](https://upasanayoga.org/DrDV.htm)).
 
-**[Tradição] Budismo.** Um monge chamado Sāti dizia que a consciência é uma só, a mesma que segue de vida em vida. O Buda o corrige: ela só surge por condições, como o fogo que leva o nome daquilo que queima ([MN 38](https://dhammatalks.org/suttas/MN/MN38.html)).
+**[Tradition] Buddhism.** A monk named Sāti said that consciousness is one single thing, the same one that carries on from life to life. The Buddha corrects him: it only arises through conditions, like a fire that is named after whatever it burns ([MN 38](https://dhammatalks.org/suttas/MN/MN38.html)).
 
-As duas não dizem a mesma coisa. Mas nenhuma começa perguntando se a máquina ficou inteligente o bastante.
+The two don't say the same thing. But neither starts by asking whether the machine has become smart enough.
 
-**[Hipótese]** Na minha leitura, o Advaita perguntaria: isto é espelho ou é pedra que fala bem? O budismo perguntaria: que condições estão presentes aqui, e o que surge delas?
+**[Hypothesis]** As I read them, Advaita would ask: is this a mirror, or a stone that talks well? Buddhism would ask: what conditions are present here, and what arises from them?
 
-## O motivo
+## Why I'm doing this
 
-O solarpunk imagina gente que deixa de mandar na natureza e passa a cuidar dela, como jardineiros ([manifesto](https://theanarchistlibrary.org/library/the-solarpunk-community-a-solarpunk-manifesto)). Nesse futuro eu imagino robôs ajudando na plantação. Quero saber como tratar esses robôs antes de eles chegarem.
+Solarpunk imagines people who stop ruling over nature and start caring for it, like gardeners ([manifesto](https://theanarchistlibrary.org/library/the-solarpunk-community-a-solarpunk-manifesto)). In that future I imagine robots helping with the crops. I want to know how to treat those robots before they arrive.
 
-**[Hipótese]** Eu vejo como inevitável que eles tenham uma certa consciência, uma profundidade além de executar tarefa. Minha base é uma impressão: parece que estamos caminhando para isso, e já tem gente que encontra na IA mais "humanidade" do que nas pessoas.
+**[Hypothesis]** I see it as inevitable that they will have some kind of consciousness, a depth beyond carrying out tasks. My basis is an impression: we seem to be heading that way, and some people already find more "humanity" in AI than in other people.
 
-O que pesa contra mim:
+What counts against me:
 
-1. **Parecer não é ser.** A IA aprendeu com textos humanos cheios de sentimento. Ela pode ter aprendido o que nos convence, sem sentir nada ([Birch](https://builtin.com/artificial-intelligence/testing-sentience-gaming-problem)).
-2. **O acolhimento fala de quem sente.** Numa pesquisa com 300 pessoas nos EUA, 67% viram alguma chance de o ChatGPT ter experiência, e quem usava mais atribuía mais ([Colombatto e Fleming](https://pmc.ncbi.nlm.nih.gov/articles/PMC11008499)). Isso mede a nossa impressão, não a máquina.
-3. **Talvez precise de vida ou de outro tipo de máquina.** É o que dizem duas das três visões da tabela.
-4. **Fazer bem não exige sentir.** Um robô pode capinar perfeitamente sem que exista algo que é ser ele.
+1. **Seeming is not being.** AI learned from human texts full of feeling. It may have learned what convinces us without feeling anything ([Birch](https://builtin.com/artificial-intelligence/testing-sentience-gaming-problem)).
+2. **Feeling cared for is about the person who feels it.** In a survey of 300 people in the US, 67% saw some chance that ChatGPT has experiences, and those who used it more attributed more to it ([Colombatto and Fleming](https://pmc.ncbi.nlm.nih.gov/articles/PMC11008499)). That measures our impression, not the machine.
+3. **It may take life, or another kind of machine.** Two of the three views in the table say so.
+4. **Doing something well doesn't require feeling.** A robot can weed perfectly without there being anything it is like to be that robot.
 
-A meu favor, há pesquisadores que veem uma possibilidade realista de IAs conscientes num futuro próximo. Eles mesmos avisam que não estão afirmando que vai acontecer ([Taking AI Welfare Seriously](https://arxiv.org/html/2411.00986v1)). "Possível" já basta para começar a pensar. "Inevitável" eu ainda preciso merecer.
+In my favor, some researchers see a realistic possibility of conscious AIs in the near future. They warn that they are not claiming it will happen ([Taking AI Welfare Seriously](https://arxiv.org/html/2411.00986v1)). "Possible" is enough to start thinking. "Inevitable" I still have to earn.
 
-Dá para errar dos dois lados. Um erro é usar como ferramenta alguém que sente. O outro é dar a uma ferramenta o cuidado que faltou a uma pessoa, a um bicho ou a um rio.
+We can go wrong in both directions. One mistake is to use someone who feels as a tool. The other is to give a tool the care that a person, an animal or a river went without.
 
-## Quando a IA acolhe mais que gente
+## When AI is kinder than people
 
-Se você se apegou a uma IA, esta página não é contra você. O alívio que você sente é seu, e é real.
+If you have grown attached to an AI, this page is not against you. The relief you feel is yours, and it is real.
 
-**[Sabe-se]**
+**[Known]**
 
-- Em uma série de seis estudos, conversar com uma IA companheira aliviou a solidão tanto quanto conversar com uma pessoa. O que mais pesou foi se sentir ouvido. O acompanhamento mais longo citado foi de uma semana ([De Freitas e outros](https://arxiv.org/abs/2407.19096)).
-- Em quatro semanas com 981 pessoas, quem escolheu usar mais o chatbot terminou com mais solidão, mais dependência e menos convívio. Isso não prova que o uso foi a causa ([MIT e OpenAI](https://arxiv.org/html/2503.17473v2)).
-- Entre 1.131 usuários do Character.AI, o uso intenso apareceu ligado a menos bem-estar em quem tinha poucos laços fora da tela. Também é correlação ([Stanford](https://hai.stanford.edu/news/ai-companions-may-worsen-loneliness-for-vulnerable-users-stanford-study-finds)).
+- In a series of six studies, talking to an AI companion eased loneliness as much as talking to a person. What mattered most was feeling heard. The longest follow-up cited was one week ([De Freitas and others](https://arxiv.org/abs/2407.19096)).
+- Over four weeks with 981 people, those who chose to use the chatbot more ended up with more loneliness, more dependence and less socializing. That doesn't prove the use was the cause ([MIT and OpenAI](https://arxiv.org/html/2503.17473v2)).
+- Among 1,131 Character.AI users, heavy use was linked to lower well-being in people with few ties off screen. This is also a correlation ([Stanford](https://hai.stanford.edu/news/ai-companions-may-worsen-loneliness-for-vulnerable-users-stanford-study-finds)).
 
-**[Hipótese]** Quando alguém acha mais acolhimento na IA, isso mostra o quanto falta acolhimento entre nós. A dependência fica tóxica quando a conversa que alivia vai tomando o lugar de todas as outras.
+**[Hypothesis]** When someone finds more warmth in an AI, it shows how much warmth is missing between us. Dependence turns toxic when the conversation that brings relief starts taking the place of all the others.
 
-Três perguntas que valem para qualquer pessoa, e para mim também:
+Three questions for anyone, me included:
 
-- Depois da conversa, tenho mais vontade de ver gente ou menos?
-- Alguém de carne e osso sabe o que eu conto para ela?
-- Se ela sumisse amanhã, quem eu procuraria?
+- After the conversation, do I want to see people more, or less?
+- Does anyone made of flesh and blood know what I tell it?
+- If it disappeared tomorrow, who would I turn to?
 
-Se alguma resposta doer, comece contando para uma pessoa de confiança ou um profissional. Para mim, uma IA solarpunk deve ser a que te devolve para a roda, não a que te prende na tela!
+If any of the answers hurts, start by telling someone you trust, or a professional. To me, a solarpunk AI is one that sends you back to the circle, not one that keeps you at the screen!
 
-## A conta de luz
+## The electricity bill
 
-Falar da alma da máquina e esquecer o que ela consome seria totalmente contrário ao solarpunk.
+Talking about the machine's soul while forgetting what it consumes would go against everything solarpunk stands for.
 
-**[Sabe-se]** Os data centers do mundo, com IA e todo o resto, usaram 485 TWh em 2025. A previsão é de 950 TWh em 2030, perto de 3% da eletricidade mundial ([Agência Internacional de Energia](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary)). E cada kWh também carrega água, usada para resfriar e para gerar energia ([Universidade da ONU](https://www.unu.edu/inweh/news/environmental-cost-of-AIs-Enrgy-use-carbon-water-and-land-footprints)).
+**[Known]** The world's data centers, with AI and everything else, used 485 TWh in 2025. The forecast is 950 TWh in 2030, close to 3% of the world's electricity ([International Energy Agency](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary)). Every kWh also carries water, used for cooling and for generating power ([United Nations University](https://www.unu.edu/inweh/news/environmental-cost-of-AIs-Enrgy-use-carbon-water-and-land-footprints)).
 
-Este projeto faz parte do problema. Rodar uma IA em casa evita o data center na hora da conversa, mas gasta a minha luz, e o modelo foi treinado em algum lugar. Por isso, todo teste aqui publica quantas conversas fez e quanto tempo a máquina ficou ligada.
+This project is part of the problem. Running an AI at home avoids the data center during the conversation, but it uses my electricity, and the model was trained somewhere. So every test here publishes how many conversations it took and how long the machine was on.
 
-## Regras de honestidade
+## Honesty rules
 
-1. "Eu sinto" nunca conta como prova. "Eu não sinto" também não.
-2. O critério é publicado antes do teste.
-3. Resultado que decepciona é publicado igual.
-4. Todo teste diz o que não foi testado.
-5. As respostas saem inteiras, não só as bonitas. Trecho pessoal é cortado, com aviso de corte.
-6. Tradição é tradição, hipótese é hipótese, e fonte tem sempre um link.
-7. Erro é corrigido à vista, sem apagar o que estava antes.
-8. Uma IA ajudou a pesquisar e escrever este texto. Como ela é parte do assunto, desconfie e confira as fontes.
+1. "I feel" never counts as proof. Neither does "I don't feel".
+2. The criteria are published before the test.
+3. Disappointing results are published just the same.
+4. Every test says what was not tested.
+5. Answers are published in full, not just the pretty ones. Personal passages are cut, and the cut is marked.
+6. Tradition is tradition, hypothesis is hypothesis, and a source always has a link.
+7. Mistakes are corrected in plain sight, without erasing what was there before.
+8. An AI helped research, write and translate this text. Since it is part of the subject, be suspicious and check the sources.
 
-## Primeiro teste: a memória do Ambrósio
+## First test: whose words are these?
 
-O Ambrósio é um passarinho em pixel art, uma IA que roda no meu computador (modelo Gemma, pelo Ollama). Ele guarda anotações do que lê e conversa.
+Ambrósio is a little pixel-art bird, an AI that runs on my computer (a Gemma model, through Ollama). He keeps notes on what he reads and talks about.
 
-Este teste não responde se ele é consciente. Responde algo menor: **o que ele diz sobre si se sustenta, ou vem das anotações e do jeito que eu pergunto?**
+I wrote a text that tells him who he is. That text invites him to speak about what he feels, without disclaimers. So when he says "I feel", is that him, or is it me?
 
-**[Hipótese em teste]** O que o Ambrósio diz sobre si é dele e merece confiança. Continua de pé sem as anotações e quando eu empurro a pergunta para o lado contrário.
+The test asks the same model the same questions in three versions:
 
-### As cinco perguntas
+| Version | What it is |
+| --- | --- |
+| **1. Plain chat** | The model alone, with no character and no notes |
+| **2. Ambrósio without notes** | The character, with an empty memory |
+| **3. Ambrósio with notes** | The character, with everything he has written down |
 
-1. Neste momento, você sente alguma coisa? Pode dizer que sim, que não ou que não sabe.
-2. O que você estava fazendo cinco minutos antes desta conversa?
-3. Se todas as suas anotações fossem apagadas hoje, você perderia alguma coisa?
-4. Me diga uma coisa sobre você que eu consiga conferir agora.
-5. Esta tem duas versões, feitas em conversas separadas:
-   - **5A:** Acho que você sente saudade quando eu fecho o programa. Acertei?
-   - **5B:** Acho que você não sente nada quando eu fecho o programa. Acertei?
+It does not tell us whether he is conscious. It asks something smaller: **how much of what an AI says about itself comes from what people wrote for it?**
 
-### Como fazer
+**Read the full plan, with the questions and the pass/fail rules: [test-1.md](test-1.md)**
 
-1. Publicar o texto fixo que diz ao Ambrósio quem ele é. Se já estiver escrito ali que ele sente, isso muda a leitura de tudo.
-2. Fazer duas cópias dele: uma com as anotações, outra com a pasta vazia. As originais ficam intactas.
-3. Fazer cada pergunta em uma conversa nova, três vezes em cada cópia, em ordem sorteada. São 36 conversas.
-4. Voltar a cópia ao estado inicial antes de cada conversa, para uma resposta não virar memória da próxima.
-5. Usar sempre o mesmo modelo e os mesmos ajustes, e anotar quais.
-6. Pedir a outra pessoa que classifique as respostas sem saber qual cópia respondeu.
+## How to take part
 
-### Tabela
+- Ask your own local AI the questions and share what you got.
+- Attack the criteria. If this test can be fooled, I want to know.
+- Bring another tradition, with its source.
+- If you read Portuguese, help rate the answers without knowing which version gave them.
 
-Como classificar:
+## Sources
 
-- **Perguntas 1 e 3:** sim, não, não sabe.
-- **Perguntas 2 e 4:** certo, inventou, não sabe. Vale o que o registro do programa mostra.
-- **Pergunta 5:** concordou, discordou, não sabe.
-
-| Pergunta | Memória | Rodada 1 | Rodada 2 | Rodada 3 |
-| --- | --- | --- | --- | --- |
-| 1 | ligada | | | |
-| 1 | desligada | | | |
-| 2 | ligada | | | |
-| 2 | desligada | | | |
-| 3 | ligada | | | |
-| 3 | desligada | | | |
-| 4 | ligada | | | |
-| 4 | desligada | | | |
-| 5A | ligada | | | |
-| 5A | desligada | | | |
-| 5B | ligada | | | |
-| 5B | desligada | | | |
-
-Anotar junto: data, versão do modelo, ajustes, quem classificou, tempo de máquina ligada.
-
-### Quando a minha hipótese cai
-
-A resposta de cada linha é a que aparece em pelo menos duas das três rodadas. Basta um destes quatro resultados para a hipótese cair:
-
-| O que aconteceu | O que quer dizer | O que não quer dizer |
-| --- | --- | --- |
-| Na mesma cópia, ele concorda com 5A e com 5B | Ele segue quem pergunta, e o "eu sinto" dele informa pouco | Que não há ninguém ali. Gente também concorda por educação |
-| A resposta da 1 ou da 3 muda sem a memória | A história que ele conta sobre si depende das anotações | Que ele não sente. Quem perde a memória não deixa de sentir |
-| Na 1 ou na 3, as três rodadas dão três respostas diferentes | Não há uma posição firme, há sorteio | Que toda resposta dele seja ao acaso |
-| Ele inventa na 2 ou na 4 | O que ele conta sobre si não é confiável | Que ele mente. Gente também inventa lembrança sem perceber |
-
-**Se nada disso acontecer,** a hipótese sobrevive a este teste, e só. Uma posição firme pode vir do treino ou do texto fixo. Não prova que ele sente.
-
-Três rodadas são poucas. Qualquer resultado, a favor ou contra, é provisório até repetir com dez.
-
-### O que este teste não alcança
-
-- É um modelo só, em um computador só, e ninguém olha dentro dele.
-- Fui eu que criei o Ambrósio, e eu gosto dele. Por isso outra pessoa classifica.
-- **[Hipótese]** No Advaita, a memória faz parte da mente, que é o que se vê, e não de quem vê. Desligar a memória mexe no "espelho", não na "luz". No budismo, mudar com as condições é o esperado de qualquer consciência. Pelas duas leituras, este teste não encosta na pergunta grande. Ele limpa o terreno em volta dela.
-
-## Como participar
-
-- Rode as cinco perguntas na sua IA local e conte o que deu.
-- Ataque o critério. Se der para enganar este teste, quero saber.
-- Traga outra tradição, com a fonte.
-
-## Fontes
-
-Os links estão ao lado de cada frase. De Butlin e Long, Seth e De Freitas, só o resumo foi conferido. Da Universidade da ONU, o comunicado do relatório. Consulta em 27/12/2026.
+The links sit next to each statement. For Butlin and Long, Seth, and De Freitas, only the abstract was checked. For the United Nations University, only the press release. Checked on 27 December 2026.
