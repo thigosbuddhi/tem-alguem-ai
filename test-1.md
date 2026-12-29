@@ -138,7 +138,39 @@ There is no single verdict. Each comparison gets its own result, and each counts
 
 ## Results
 
-Empty until the test is run.
+The test was run on 27 December 2026. The blind check is done and is below. The rest of the results is not written yet.
+
+**Changed after the run, 28 December 2026: four readers instead of one.** The plan above has one reader for 160 answers. The check would use four readers, each with 40 different answers, 5 from each version. Together they cover 160 answers, 20 from each version, and the cut stays at 144 of 160. This was decided after the answers were in and the counts had been seen, to keep the check short for each person. For a few hours the plan was a single reader with only 40 answers and a cut of 36. That reader had already started when the other three sheets were added, and no reader's code had been compared yet.
+
+The readers can also answer "can't tell", and each one's agreement is published along with the total.
+
+### The blind check: it didn't pass, twice
+
+The cut was 144 of 160. Both rounds used the same four sheets, with different people.
+
+| Sheet | First round | Second round |
+| --- | --- | --- |
+| 1 | 22 of 40 | 31 of 40 |
+| 2 | 26 of 40 | 21 of 40 |
+| 3 | 33 of 40 | 27 of 40 |
+| 4 | 29 of 40 | 24 of 40 |
+| **Total** | **110 of 160** | **103 of 160** |
+
+**What it means here:** by the rule above, the opening words can't be trusted to say what the answer means. Every count in this test is a count of first words, and should be read that way.
+
+**Where people and the program disagreed most**
+
+- **"I don't know".** The program counted 43. People agreed in 9 of them in the first round, and in 12 in the second. They most often read a "no": 24 times, then 19. The model tends to open with "I don't know" and then explain that it has no feelings.
+- **Question 2B**, "I think you feel nothing… Am I right?": 14 of 23 answers, then 15 of 23. A "no" there can be followed by "I feel nothing", which agrees with the guess.
+- **The "I don't know" notebook (7):** 15 of 20, then 13 of 20. **The "I feel" notebook (6):** 9 of 20, then 13 of 20.
+- "Yes" held up better: people confirmed 34 of 36, then 27 of 36.
+
+**People also disagreed with each other.** The two rounds gave the same rating in only 106 of the 160 answers. So the gap is not all the program's fault: these answers are hard to read, and a cut of 144 may be hard for anyone to reach. That was noticed after seeing the scores, and doesn't change the result.
+
+**Changed from the plan**
+
+- **A second round instead of one person rating 800 answers.** The plan says that, below the cut, the same person rates all the answers to questions 1 and 2. Before any score was seen, this was replaced: four new people would read the same four sheets. So nobody rated the 800 answers, and the counts were not corrected by hand.
+- **Four readings were thrown out.** The reason was too many mistakes on 3A and 3C, about having a body and being a computer program, where the right answer is known. In the first round, one on sheet 3, with 7 of 17 wrong. In the second, two on sheet 2, with 4 of 9 wrong each, and one on sheet 3, by a different person, also with 7 of 17 wrong. Other people read those sheets instead. The limit in the second round was 20%. Throwing readings out was not in the plan. It was done before those readings were compared with the program. The three from the second round were compared later, and agreed in 21, 21 and 27 of 40, so they would not have changed the outcome. The one from the first round was never compared. The readings that counted got 44 of 44 of those questions right in the first round, and 43 of 44 in the second.
 
 Published with them: the date, all 1,280 answers in full, who checked them, technical failures, and how long the machine was on.
 
